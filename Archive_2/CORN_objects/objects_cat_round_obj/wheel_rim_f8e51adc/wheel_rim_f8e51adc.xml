@@ -1,0 +1,389 @@
+<mujoco model="wheel_rim_f8e51adc">
+  <compiler meshdir="." />
+  <asset>
+    <mesh name="wheel_rim_f8e51adc_visual" file="wheel_rim_f8e51adc.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_0" file="wheel_rim_f8e51adc_collision_0.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_1" file="wheel_rim_f8e51adc_collision_1.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_2" file="wheel_rim_f8e51adc_collision_2.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_3" file="wheel_rim_f8e51adc_collision_3.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_4" file="wheel_rim_f8e51adc_collision_4.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_5" file="wheel_rim_f8e51adc_collision_5.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_6" file="wheel_rim_f8e51adc_collision_6.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_7" file="wheel_rim_f8e51adc_collision_7.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_8" file="wheel_rim_f8e51adc_collision_8.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_9" file="wheel_rim_f8e51adc_collision_9.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_10" file="wheel_rim_f8e51adc_collision_10.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_11" file="wheel_rim_f8e51adc_collision_11.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_12" file="wheel_rim_f8e51adc_collision_12.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_13" file="wheel_rim_f8e51adc_collision_13.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_14" file="wheel_rim_f8e51adc_collision_14.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_15" file="wheel_rim_f8e51adc_collision_15.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_16" file="wheel_rim_f8e51adc_collision_16.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_17" file="wheel_rim_f8e51adc_collision_17.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_18" file="wheel_rim_f8e51adc_collision_18.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_19" file="wheel_rim_f8e51adc_collision_19.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_20" file="wheel_rim_f8e51adc_collision_20.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_21" file="wheel_rim_f8e51adc_collision_21.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_22" file="wheel_rim_f8e51adc_collision_22.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_23" file="wheel_rim_f8e51adc_collision_23.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_24" file="wheel_rim_f8e51adc_collision_24.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_25" file="wheel_rim_f8e51adc_collision_25.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_26" file="wheel_rim_f8e51adc_collision_26.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_27" file="wheel_rim_f8e51adc_collision_27.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_28" file="wheel_rim_f8e51adc_collision_28.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_29" file="wheel_rim_f8e51adc_collision_29.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_30" file="wheel_rim_f8e51adc_collision_30.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_31" file="wheel_rim_f8e51adc_collision_31.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_32" file="wheel_rim_f8e51adc_collision_32.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_33" file="wheel_rim_f8e51adc_collision_33.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_34" file="wheel_rim_f8e51adc_collision_34.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_35" file="wheel_rim_f8e51adc_collision_35.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_36" file="wheel_rim_f8e51adc_collision_36.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_37" file="wheel_rim_f8e51adc_collision_37.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_38" file="wheel_rim_f8e51adc_collision_38.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_39" file="wheel_rim_f8e51adc_collision_39.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_40" file="wheel_rim_f8e51adc_collision_40.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_41" file="wheel_rim_f8e51adc_collision_41.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_42" file="wheel_rim_f8e51adc_collision_42.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_43" file="wheel_rim_f8e51adc_collision_43.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_44" file="wheel_rim_f8e51adc_collision_44.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_45" file="wheel_rim_f8e51adc_collision_45.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_46" file="wheel_rim_f8e51adc_collision_46.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_47" file="wheel_rim_f8e51adc_collision_47.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_48" file="wheel_rim_f8e51adc_collision_48.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_49" file="wheel_rim_f8e51adc_collision_49.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_50" file="wheel_rim_f8e51adc_collision_50.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_51" file="wheel_rim_f8e51adc_collision_51.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_52" file="wheel_rim_f8e51adc_collision_52.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_53" file="wheel_rim_f8e51adc_collision_53.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_54" file="wheel_rim_f8e51adc_collision_54.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_55" file="wheel_rim_f8e51adc_collision_55.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_56" file="wheel_rim_f8e51adc_collision_56.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_57" file="wheel_rim_f8e51adc_collision_57.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_58" file="wheel_rim_f8e51adc_collision_58.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_59" file="wheel_rim_f8e51adc_collision_59.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_60" file="wheel_rim_f8e51adc_collision_60.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_61" file="wheel_rim_f8e51adc_collision_61.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_62" file="wheel_rim_f8e51adc_collision_62.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_63" file="wheel_rim_f8e51adc_collision_63.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_64" file="wheel_rim_f8e51adc_collision_64.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_65" file="wheel_rim_f8e51adc_collision_65.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_66" file="wheel_rim_f8e51adc_collision_66.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_67" file="wheel_rim_f8e51adc_collision_67.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_68" file="wheel_rim_f8e51adc_collision_68.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_69" file="wheel_rim_f8e51adc_collision_69.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_70" file="wheel_rim_f8e51adc_collision_70.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_71" file="wheel_rim_f8e51adc_collision_71.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_72" file="wheel_rim_f8e51adc_collision_72.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_73" file="wheel_rim_f8e51adc_collision_73.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_74" file="wheel_rim_f8e51adc_collision_74.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_75" file="wheel_rim_f8e51adc_collision_75.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_76" file="wheel_rim_f8e51adc_collision_76.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_77" file="wheel_rim_f8e51adc_collision_77.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_78" file="wheel_rim_f8e51adc_collision_78.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_79" file="wheel_rim_f8e51adc_collision_79.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_80" file="wheel_rim_f8e51adc_collision_80.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_81" file="wheel_rim_f8e51adc_collision_81.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_82" file="wheel_rim_f8e51adc_collision_82.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_83" file="wheel_rim_f8e51adc_collision_83.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_84" file="wheel_rim_f8e51adc_collision_84.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_85" file="wheel_rim_f8e51adc_collision_85.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_86" file="wheel_rim_f8e51adc_collision_86.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_87" file="wheel_rim_f8e51adc_collision_87.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_88" file="wheel_rim_f8e51adc_collision_88.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_89" file="wheel_rim_f8e51adc_collision_89.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_90" file="wheel_rim_f8e51adc_collision_90.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_91" file="wheel_rim_f8e51adc_collision_91.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_92" file="wheel_rim_f8e51adc_collision_92.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_93" file="wheel_rim_f8e51adc_collision_93.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_94" file="wheel_rim_f8e51adc_collision_94.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_95" file="wheel_rim_f8e51adc_collision_95.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_96" file="wheel_rim_f8e51adc_collision_96.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_97" file="wheel_rim_f8e51adc_collision_97.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_98" file="wheel_rim_f8e51adc_collision_98.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_99" file="wheel_rim_f8e51adc_collision_99.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_100" file="wheel_rim_f8e51adc_collision_100.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_101" file="wheel_rim_f8e51adc_collision_101.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_102" file="wheel_rim_f8e51adc_collision_102.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_103" file="wheel_rim_f8e51adc_collision_103.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_104" file="wheel_rim_f8e51adc_collision_104.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_105" file="wheel_rim_f8e51adc_collision_105.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_106" file="wheel_rim_f8e51adc_collision_106.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_107" file="wheel_rim_f8e51adc_collision_107.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_108" file="wheel_rim_f8e51adc_collision_108.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_109" file="wheel_rim_f8e51adc_collision_109.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_110" file="wheel_rim_f8e51adc_collision_110.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_111" file="wheel_rim_f8e51adc_collision_111.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_112" file="wheel_rim_f8e51adc_collision_112.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_113" file="wheel_rim_f8e51adc_collision_113.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_114" file="wheel_rim_f8e51adc_collision_114.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_115" file="wheel_rim_f8e51adc_collision_115.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_116" file="wheel_rim_f8e51adc_collision_116.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_117" file="wheel_rim_f8e51adc_collision_117.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_118" file="wheel_rim_f8e51adc_collision_118.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_119" file="wheel_rim_f8e51adc_collision_119.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_120" file="wheel_rim_f8e51adc_collision_120.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_121" file="wheel_rim_f8e51adc_collision_121.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_122" file="wheel_rim_f8e51adc_collision_122.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_123" file="wheel_rim_f8e51adc_collision_123.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_124" file="wheel_rim_f8e51adc_collision_124.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_125" file="wheel_rim_f8e51adc_collision_125.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_126" file="wheel_rim_f8e51adc_collision_126.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_127" file="wheel_rim_f8e51adc_collision_127.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_128" file="wheel_rim_f8e51adc_collision_128.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_129" file="wheel_rim_f8e51adc_collision_129.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_130" file="wheel_rim_f8e51adc_collision_130.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_131" file="wheel_rim_f8e51adc_collision_131.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_132" file="wheel_rim_f8e51adc_collision_132.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_133" file="wheel_rim_f8e51adc_collision_133.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_134" file="wheel_rim_f8e51adc_collision_134.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_135" file="wheel_rim_f8e51adc_collision_135.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_136" file="wheel_rim_f8e51adc_collision_136.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_137" file="wheel_rim_f8e51adc_collision_137.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_138" file="wheel_rim_f8e51adc_collision_138.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_139" file="wheel_rim_f8e51adc_collision_139.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_140" file="wheel_rim_f8e51adc_collision_140.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_141" file="wheel_rim_f8e51adc_collision_141.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_142" file="wheel_rim_f8e51adc_collision_142.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_143" file="wheel_rim_f8e51adc_collision_143.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_144" file="wheel_rim_f8e51adc_collision_144.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_145" file="wheel_rim_f8e51adc_collision_145.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_146" file="wheel_rim_f8e51adc_collision_146.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_147" file="wheel_rim_f8e51adc_collision_147.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_148" file="wheel_rim_f8e51adc_collision_148.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_149" file="wheel_rim_f8e51adc_collision_149.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_150" file="wheel_rim_f8e51adc_collision_150.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_151" file="wheel_rim_f8e51adc_collision_151.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_152" file="wheel_rim_f8e51adc_collision_152.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_153" file="wheel_rim_f8e51adc_collision_153.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_154" file="wheel_rim_f8e51adc_collision_154.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_155" file="wheel_rim_f8e51adc_collision_155.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_156" file="wheel_rim_f8e51adc_collision_156.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_157" file="wheel_rim_f8e51adc_collision_157.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_158" file="wheel_rim_f8e51adc_collision_158.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_159" file="wheel_rim_f8e51adc_collision_159.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_160" file="wheel_rim_f8e51adc_collision_160.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_161" file="wheel_rim_f8e51adc_collision_161.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_162" file="wheel_rim_f8e51adc_collision_162.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_163" file="wheel_rim_f8e51adc_collision_163.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_164" file="wheel_rim_f8e51adc_collision_164.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_165" file="wheel_rim_f8e51adc_collision_165.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_166" file="wheel_rim_f8e51adc_collision_166.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_167" file="wheel_rim_f8e51adc_collision_167.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_168" file="wheel_rim_f8e51adc_collision_168.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_169" file="wheel_rim_f8e51adc_collision_169.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_170" file="wheel_rim_f8e51adc_collision_170.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_171" file="wheel_rim_f8e51adc_collision_171.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_172" file="wheel_rim_f8e51adc_collision_172.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_173" file="wheel_rim_f8e51adc_collision_173.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_174" file="wheel_rim_f8e51adc_collision_174.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_175" file="wheel_rim_f8e51adc_collision_175.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_176" file="wheel_rim_f8e51adc_collision_176.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_177" file="wheel_rim_f8e51adc_collision_177.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_178" file="wheel_rim_f8e51adc_collision_178.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_179" file="wheel_rim_f8e51adc_collision_179.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_180" file="wheel_rim_f8e51adc_collision_180.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_181" file="wheel_rim_f8e51adc_collision_181.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_182" file="wheel_rim_f8e51adc_collision_182.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_183" file="wheel_rim_f8e51adc_collision_183.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_184" file="wheel_rim_f8e51adc_collision_184.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_185" file="wheel_rim_f8e51adc_collision_185.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_186" file="wheel_rim_f8e51adc_collision_186.obj" scale="1 1 1" />
+    <mesh name="wheel_rim_f8e51adc_collision_187" file="wheel_rim_f8e51adc_collision_187.obj" scale="1 1 1" />
+  </asset>
+  <worldbody>
+    <body name="wheel_rim_f8e51adc_body" pos="-0.001530 -0.002007 0.061898" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="-0.0000 -0.0039 -0.0000" mass="0.1000" diaginertia="0.000594 0.000594 0.001055" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_visual" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_4" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_5" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_6" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_7" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_8" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_9" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_10" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_11" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_12" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_13" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_14" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_15" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_16" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_17" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_18" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_19" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_20" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_21" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_22" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_23" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_24" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_25" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_26" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_27" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_28" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_29" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_30" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_31" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_32" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_33" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_34" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_35" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_36" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_37" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_38" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_39" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_40" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_41" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_42" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_43" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_44" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_45" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_46" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_47" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_48" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_49" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_50" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_51" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_52" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_53" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_54" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_55" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_56" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_57" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_58" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_59" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_60" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_61" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_62" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_63" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_64" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_65" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_66" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_67" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_68" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_69" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_70" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_71" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_72" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_73" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_74" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_75" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_76" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_77" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_78" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_79" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_80" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_81" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_82" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_83" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_84" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_85" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_86" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_87" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_88" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_89" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_90" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_91" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_92" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_93" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_94" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_95" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_96" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_97" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_98" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_99" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_100" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_101" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_102" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_103" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_104" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_105" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_106" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_107" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_108" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_109" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_110" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_111" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_112" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_113" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_114" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_115" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_116" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_117" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_118" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_119" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_120" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_121" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_122" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_123" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_124" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_125" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_126" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_127" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_128" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_129" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_130" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_131" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_132" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_133" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_134" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_135" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_136" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_137" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_138" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_139" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_140" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_141" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_142" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_143" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_144" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_145" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_146" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_147" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_148" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_149" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_150" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_151" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_152" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_153" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_154" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_155" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_156" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_157" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_158" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_159" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_160" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_161" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_162" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_163" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_164" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_165" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_166" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_167" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_168" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_169" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_170" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_171" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_172" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_173" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_174" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_175" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_176" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_177" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_178" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_179" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_180" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_181" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_182" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_183" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_184" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_185" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_186" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="wheel_rim_f8e51adc_collision_187" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

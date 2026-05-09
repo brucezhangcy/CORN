@@ -80,13 +80,40 @@ def hydra_cli(
                     .format(sig))
 
         # NOTE: using @wraps to forward main() documentation.
-        # NOTE: hydra only works with relative path...
-        rel_path: str = os.path.relpath(config_path,
-                                        start=Path(__file__).parent.resolve())
+        # NOTE: Hydra 1.3+ resolves relative config_path using the CALLER's
+        # module (via inspect.stack), which becomes __main__ when this decorator
+        # is applied at module level (e.g. in train_ppo_arm.py), yielding a
+        # wrong module path like 'src.pkm.data.cfg'. We resolve config_path to
+        # an absolute path ourselves (relative to the file that applied
+        # @hydra_cli), then convert to a pkg:// URI to bypass Hydra's
+        # caller-relative resolution entirely.
+        import pkm as _pkm_pkg
+        _pkm_root = Path(_pkm_pkg.__file__).parent
+
+        _cfg_path = Path(config_path)
+        if not _cfg_path.is_absolute():
+            # Walk up the call stack to find the first frame outside this file
+            # (i.e. the script that applied @hydra_cli), then resolve relative
+            # to its directory.
+            _this_file = Path(__file__).resolve()
+            for _fi in inspect.stack():
+                _caller = Path(_fi.filename).resolve()
+                if _caller != _this_file:
+                    _cfg_path = (_caller.parent / _cfg_path).resolve()
+                    break
+            else:
+                _cfg_path = _cfg_path.resolve()
+
+        try:
+            _rel = _cfg_path.relative_to(_pkm_root)
+            _hydra_cfg_path = 'pkg://pkm.' + '.'.join(_rel.parts)
+        except ValueError:
+            # config_path is outside the pkm package — use absolute path
+            _hydra_cfg_path = str(_cfg_path)
 
         @wraps(main)
         @hydra.main(
-            config_path=rel_path,
+            config_path=_hydra_cfg_path,
             config_name=config_name,
             version_base=None)
         def wrapper(cli_cfg: DictConfig):

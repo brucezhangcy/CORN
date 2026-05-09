@@ -51,6 +51,7 @@ from pkm.env.scene.cone_object_set import ConeObjectSet
 from pkm.env.scene.cylinder_object_set import CylinderObjectSet
 from pkm.env.scene.prism_object_set import PrismObjectSet
 from pkm.env.scene.mesh_object_set import MeshObjectSet
+from pkm.env.scene.archive2_object_set import Archive2ObjectSet
 from pkm.env.scene.filter_object_set import FilteredObjectSet, FilterDims
 from pkm.env.scene.combine_object_set import CombinedObjectSet
 from pkm.env.scene.scenario_object_set import ScenarioObjectSet
@@ -250,6 +251,8 @@ class TableTopWithObjectScene(TableTopScene):
         dgn: DGNObjectSet.Config = DGNObjectSet.Config()
         scenario: ScenarioObjectSet.Config = ScenarioObjectSet.Config()
         mesh: MeshObjectSet.Config = MeshObjectSet.Config()
+        archive2: Archive2ObjectSet.Config = Archive2ObjectSet.Config()
+        obj_subset: Archive2ObjectSet.Config = Archive2ObjectSet.Config()
         need_attr: Optional[Tuple[str, ...]] = ('num_verts',)
 
         mode: str = 'train'
@@ -374,6 +377,10 @@ class TableTopWithObjectScene(TableTopScene):
                 meta = ScenarioObjectSet(cfg.scenario)
             elif base_set == 'mesh':
                 meta = MeshObjectSet(cfg.mesh)
+            elif base_set == 'archive2':
+                meta = Archive2ObjectSet(cfg.archive2)
+            elif base_set == 'obj_subset':
+                meta = Archive2ObjectSet(cfg.obj_subset)
             else:
                 raise KeyError(F'Unknown base object set = {cfg.base_set}')
             keys = meta.keys()

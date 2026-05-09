@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.3
 # TODO: Consider swapping base image depending on availability of graphics device.
-ARG BASE_IMAGE=nvidia/cuda:11.3.1-devel-ubuntu20.04
+ARG BASE_IMAGE=nvidia/cuda:11.8.0-devel-ubuntu20.04
 
 FROM ${BASE_IMAGE} as base
 
@@ -138,10 +138,11 @@ RUN printf 'export CUDA_HOME=/usr/local/cuda\nexport LD_LIBRARY_PATH="${LD_LIBRA
 # comptibility between pytorch and tensorboard.
 RUN python3 -m pip install --upgrade \
     setuptools==59.5.0 \
-    torch==1.11.0+cu113 \
-    torchvision==0.12.0+cu113 \
+    torch==2.0.0+cu118 \
+    torchvision==0.15.1+cu118 \
+    torchaudio==2.0.1 \
     tensorboard \
-    --extra-index-url https://download.pytorch.org/whl/cu113
+    --extra-index-url https://download.pytorch.org/whl/cu118
 
 # Install python utilities, RL,
 # geometry processing / IO, rendering,
@@ -162,12 +163,12 @@ RUN python3 -m pip install --upgrade \
     rtree fvcore iopath
 RUN PY_VERSION_MINOR="$(python3 -c 'import sys; print(sys.version_info.minor)')" && \
     python3 -m pip install --no-index --no-cache --upgrade \ 
-    -f "https://dl.fbaipublicfiles.com/pytorch3d/packaging/wheels/py3${PY_VERSION_MINOR}_cu113_pyt1110/download.html" \
+    -f "https://dl.fbaipublicfiles.com/pytorch3d/packaging/wheels/py3${PY_VERSION_MINOR}_cu118_pyt200/download.html" \
     pytorch3d
 
 # NOTE: pytorch-points3d
 RUN python3 -m pip install --upgrade --no-index \
-    -f 'https://data.pyg.org/whl/torch-1.11.0+cu113.html' \
+    -f 'https://data.pyg.org/whl/torch-2.0.0+cu118.html' \
     torch-scatter torch-sparse torch-cluster torch-spline-conv
 
 # pytorch-geometric should be installed separately after build docker
@@ -181,7 +182,7 @@ RUN python3 -m pip install --upgrade --no-index \
 # Reference:
 # https://stackoverflow.com/questions/59691207/docker-build-with-nvidia-runtime
 # https://github.com/NVIDIA/nvidia-docker/wiki/Advanced-topics#default-runtime
-ENV TORCH_CUDA_ARCH_LIST='Ampere'
+ENV TORCH_CUDA_ARCH_LIST='8.9'
 # RUN FORCE_CUDA=1 python3 -m pip install \
 # #     torch-points-kernels
 # RUN python3 -m pip install --upgrade \

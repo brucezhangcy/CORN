@@ -1,0 +1,99 @@
+<mujoco model="Sapota_Threshold_4_Ceramic_Round_Planter_Red">
+  <compiler meshdir="." balanceinertia="true" />
+  <asset>
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_0.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_0" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_1.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_1" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_2.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_2" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_3.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_3" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_4.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_4" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_5.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_5" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_6.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_6" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_7.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_7" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_8.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_8" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_9.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_9" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_10.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_10" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_11.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_11" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_12.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_12" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_13.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_13" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_14.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_14" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_15.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_15" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_16.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_16" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_17.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_17" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_18.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_18" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_19.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_19" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_20.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_20" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_21.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_21" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_22.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_22" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_23.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_23" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_24.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_24" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_25.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_25" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_26.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_26" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_27.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_27" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_28.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_28" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_29.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_29" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_30.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_30" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_31.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_31" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_32.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_32" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_33.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_33" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_34.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_34" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_35.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_35" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_36.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_36" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_37.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_37" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_38.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_38" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_39.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_39" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_40.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_40" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_41.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_41" />
+    <mesh file="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_42.obj" scale="1 1 1" name="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_42" />
+  </asset>
+  <worldbody>
+    <body name="Sapota_Threshold_4_Ceramic_Round_Planter_Red" pos="-0.000420 -0.000488 0.134541" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0000 0.0000 0.0000" mass="0.2500" diaginertia="0.002473 0.002428 0.002149" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_4" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_5" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_6" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_7" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_8" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_9" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_10" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_11" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_12" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_13" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_14" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_15" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_16" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_17" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_18" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_19" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_20" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_21" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_22" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_23" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_24" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_25" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_26" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_27" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_28" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_29" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_30" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_31" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_32" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_33" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_34" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_35" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_36" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_37" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_38" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_39" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_40" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_41" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Sapota_Threshold_4_Ceramic_Round_Planter_Red_collision_42" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

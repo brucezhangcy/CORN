@@ -478,9 +478,6 @@ class NvdrCameraWrapper(ObservationWrapper):
             for s in sel:
                 s.append(len(object_urdfs))
 
-        # print(object_urdfs)
-        # print(body_counts)
-        # print(sel)
         # print('actor args', env.gym.actor_args)
         # raise ValueError('stop.')
         use_cube = False

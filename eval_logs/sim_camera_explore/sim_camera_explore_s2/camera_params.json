@@ -1,0 +1,42 @@
+{
+  "note": "Sim NVDR camera. K is derived from FOV for a pinhole model. T_cam (world->camera) is computed at runtime by pytorch3d look_at_view_transform(eye, at, up).",
+  "resolution": {
+    "width": 224,
+    "height": 224
+  },
+  "fov_deg": 90.0,
+  "K": [
+    [
+      112.00000000000001,
+      0.0,
+      112.0
+    ],
+    [
+      0.0,
+      112.00000000000001,
+      112.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "eye": [
+    0.54,
+    0.0,
+    0.9
+  ],
+  "at": [
+    -0.2,
+    0.0,
+    0.4
+  ],
+  "up": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "z_near": 0.001,
+  "z_far": 10.0
+}

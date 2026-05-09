@@ -1,0 +1,101 @@
+<mujoco model="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag">
+  <compiler meshdir="." balanceinertia="true" />
+  <asset>
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_0.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_0" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_1.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_1" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_2.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_2" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_3.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_3" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_4.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_4" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_5.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_5" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_6.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_6" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_7.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_7" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_8.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_8" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_9.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_9" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_10.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_10" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_11.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_11" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_12.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_12" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_13.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_13" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_14.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_14" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_15.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_15" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_16.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_16" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_17.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_17" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_18.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_18" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_19.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_19" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_20.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_20" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_21.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_21" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_22.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_22" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_23.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_23" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_24.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_24" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_25.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_25" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_26.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_26" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_27.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_27" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_28.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_28" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_29.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_29" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_30.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_30" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_31.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_31" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_32.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_32" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_33.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_33" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_34.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_34" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_35.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_35" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_36.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_36" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_37.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_37" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_38.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_38" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_39.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_39" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_40.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_40" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_41.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_41" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_42.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_42" />
+    <mesh file="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_43.obj" scale="1 1 1" name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_43" />
+  </asset>
+  <worldbody>
+    <body name="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag" pos="-0.112840 -0.015699 0.055693" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0000 0.0000 0.0000" mass="0.2500" diaginertia="0.001684 0.002430 0.001262" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_4" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_5" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_6" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_7" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_8" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_9" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_10" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_11" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_12" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_13" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_14" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_15" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_16" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_17" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_18" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_19" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_20" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_21" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_22" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_23" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_24" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_25" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_26" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_27" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_28" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_29" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_30" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_31" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_32" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_33" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_34" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_35" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_36" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_37" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_38" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_39" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_40" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_41" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_42" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag_collision_43" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

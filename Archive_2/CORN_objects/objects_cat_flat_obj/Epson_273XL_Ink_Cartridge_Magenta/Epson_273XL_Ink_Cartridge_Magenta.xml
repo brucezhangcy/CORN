@@ -1,0 +1,21 @@
+<mujoco model="Epson_273XL_Ink_Cartridge_Magenta">
+  <compiler meshdir="." balanceinertia="true" />
+  <asset>
+    <mesh file="Epson_273XL_Ink_Cartridge_Magenta.obj" scale="1 1 1" name="Epson_273XL_Ink_Cartridge_Magenta" />
+    <mesh file="Epson_273XL_Ink_Cartridge_Magenta_collision_0.obj" scale="1 1 1" name="Epson_273XL_Ink_Cartridge_Magenta_collision_0" />
+    <mesh file="Epson_273XL_Ink_Cartridge_Magenta_collision_1.obj" scale="1 1 1" name="Epson_273XL_Ink_Cartridge_Magenta_collision_1" />
+    <mesh file="Epson_273XL_Ink_Cartridge_Magenta_collision_2.obj" scale="1 1 1" name="Epson_273XL_Ink_Cartridge_Magenta_collision_2" />
+    <mesh file="Epson_273XL_Ink_Cartridge_Magenta_collision_3.obj" scale="1 1 1" name="Epson_273XL_Ink_Cartridge_Magenta_collision_3" />
+  </asset>
+  <worldbody>
+    <body name="Epson_273XL_Ink_Cartridge_Magenta" pos="-0.000129 0.001902 0.023652" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0000 0.0000 0.0000" mass="0.2500" diaginertia="0.001551 0.001916 0.000454" />
+      <geom type="mesh" mesh="Epson_273XL_Ink_Cartridge_Magenta" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="Epson_273XL_Ink_Cartridge_Magenta_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Epson_273XL_Ink_Cartridge_Magenta_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Epson_273XL_Ink_Cartridge_Magenta_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Epson_273XL_Ink_Cartridge_Magenta_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

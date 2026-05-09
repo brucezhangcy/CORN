@@ -1,0 +1,14 @@
+<mujoco model="Granimals_20_Wooden_ABC_Blocks_Wagon_85VdSftGsLi">
+  <compiler meshdir="." balanceinertia="true" />
+  <asset>
+    <mesh file="Granimals_20_Wooden_ABC_Blocks_Wagon_85VdSftGsLi.obj" scale="1 1 1" name="Granimals_20_Wooden_ABC_Blocks_Wagon_85VdSftGsLi" />
+  </asset>
+  <worldbody>
+    <body name="Granimals_20_Wooden_ABC_Blocks_Wagon_85VdSftGsLi" pos="0.004337 -0.004148 0.141843" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0000 0.0000 0.0000" mass="0.1000" diaginertia="0.001382 0.001336 0.0014124" />
+      <geom type="mesh" mesh="Granimals_20_Wooden_ABC_Blocks_Wagon_85VdSftGsLi" contype="0" conaffinity="0" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="box" size="0.1449 0.1494 0.1413" pos="0 0 0.0008" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

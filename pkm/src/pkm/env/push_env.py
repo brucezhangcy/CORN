@@ -32,6 +32,7 @@ from pkm.env.robot.cube_poker import CubePoker
 from pkm.env.robot.object_poker import ObjectPoker
 from pkm.env.robot.ur5_fe import UR5FE, matrix_from_quaternion
 from pkm.env.robot.franka import Franka
+from pkm.env.robot.trossen import Trossen
 from pkm.env.robot.push_stick import PushStick
 
 from pkm.env.env.help.with_nvdr_camera import WithNvdrCamera
@@ -73,6 +74,7 @@ class PushEnv(EnvBase):
         ur5_fe: UR5FE.Config = UR5FE.Config()
         object_poker: ObjectPoker.Config = ObjectPoker.Config()
         franka: Franka.Config = Franka.Config()
+        trossen: Trossen.Config = Trossen.Config()
         fe_gripper: FEGripper.Config = FEGripper.Config()
         push_stick: PushStick.Config = PushStick.Config()
         which_robot: str = 'virtual'
@@ -109,6 +111,8 @@ class PushEnv(EnvBase):
             self.robot_cfg = cfg.ur5_fe
         elif cfg.which_robot == 'franka':
             self.robot_cfg = cfg.franka
+        elif cfg.which_robot == 'trossen':
+            self.robot_cfg = cfg.trossen
         elif cfg.which_robot == 'virtual':
             self.robot_cfg = cfg.virtual_poker
         elif cfg.which_robot == 'fe_gripper':
@@ -126,6 +130,8 @@ class PushEnv(EnvBase):
             robot = UR5FE(self.robot_cfg)
         elif cfg.which_robot == 'franka':
             robot = Franka(self.robot_cfg)
+        elif cfg.which_robot == 'trossen':
+            robot = Trossen(self.robot_cfg)
         elif cfg.which_robot == 'fe_gripper':
             robot = FEGripper(self.robot_cfg)
         elif cfg.which_robot == 'push_stick':

@@ -1,0 +1,97 @@
+<mujoco model="hubcap_226563c2">
+  <compiler meshdir="." />
+  <asset>
+    <mesh name="hubcap_226563c2_visual" file="hubcap_226563c2.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_0" file="hubcap_226563c2_collision_0.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_1" file="hubcap_226563c2_collision_1.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_2" file="hubcap_226563c2_collision_2.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_3" file="hubcap_226563c2_collision_3.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_4" file="hubcap_226563c2_collision_4.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_5" file="hubcap_226563c2_collision_5.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_6" file="hubcap_226563c2_collision_6.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_7" file="hubcap_226563c2_collision_7.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_8" file="hubcap_226563c2_collision_8.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_9" file="hubcap_226563c2_collision_9.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_10" file="hubcap_226563c2_collision_10.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_11" file="hubcap_226563c2_collision_11.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_12" file="hubcap_226563c2_collision_12.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_13" file="hubcap_226563c2_collision_13.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_14" file="hubcap_226563c2_collision_14.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_15" file="hubcap_226563c2_collision_15.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_16" file="hubcap_226563c2_collision_16.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_17" file="hubcap_226563c2_collision_17.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_18" file="hubcap_226563c2_collision_18.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_19" file="hubcap_226563c2_collision_19.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_20" file="hubcap_226563c2_collision_20.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_21" file="hubcap_226563c2_collision_21.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_22" file="hubcap_226563c2_collision_22.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_23" file="hubcap_226563c2_collision_23.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_24" file="hubcap_226563c2_collision_24.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_25" file="hubcap_226563c2_collision_25.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_26" file="hubcap_226563c2_collision_26.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_27" file="hubcap_226563c2_collision_27.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_28" file="hubcap_226563c2_collision_28.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_29" file="hubcap_226563c2_collision_29.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_30" file="hubcap_226563c2_collision_30.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_31" file="hubcap_226563c2_collision_31.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_32" file="hubcap_226563c2_collision_32.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_33" file="hubcap_226563c2_collision_33.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_34" file="hubcap_226563c2_collision_34.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_35" file="hubcap_226563c2_collision_35.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_36" file="hubcap_226563c2_collision_36.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_37" file="hubcap_226563c2_collision_37.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_38" file="hubcap_226563c2_collision_38.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_39" file="hubcap_226563c2_collision_39.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_40" file="hubcap_226563c2_collision_40.obj" scale="1 1 1" />
+    <mesh name="hubcap_226563c2_collision_41" file="hubcap_226563c2_collision_41.obj" scale="1 1 1" />
+  </asset>
+  <worldbody>
+    <body name="hubcap_226563c2_body" pos="-0.001288 0.000511 0.004869" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0001 0.0341 -0.0030" mass="0.1000" diaginertia="0.000616 0.000637 0.001189" />
+      <geom type="mesh" mesh="hubcap_226563c2_visual" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_4" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_5" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_6" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_7" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_8" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_9" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_10" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_11" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_12" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_13" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_14" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_15" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_16" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_17" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_18" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_19" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_20" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_21" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_22" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_23" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_24" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_25" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_26" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_27" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_28" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_29" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_30" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_31" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_32" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_33" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_34" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_35" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_36" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_37" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_38" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_39" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_40" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="hubcap_226563c2_collision_41" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

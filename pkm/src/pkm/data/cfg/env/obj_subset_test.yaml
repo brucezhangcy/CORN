@@ -1,0 +1,16 @@
+# @package _global_
+
+defaults:
+  - icra_base
+
+env:
+  single_object_scene:
+    base_set: ['obj_subset']
+    filter_file: null
+    obj_subset:
+      root_path: '/home/brucezhang/Downloads/corn/objects_obj_subset'
+      obj_list: '/home/brucezhang/Downloads/corn/objects_obj_subset/test_objects.txt'
+      cache_dir: '/tmp/obj_subset_poses'
+    num_object_types: 8
+
+env_name: 'obj_subset_test'

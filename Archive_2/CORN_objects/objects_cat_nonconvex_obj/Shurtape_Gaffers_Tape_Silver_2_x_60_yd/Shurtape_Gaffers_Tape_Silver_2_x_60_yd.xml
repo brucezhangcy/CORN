@@ -1,0 +1,35 @@
+<mujoco model="Shurtape_Gaffers_Tape_Silver_2_x_60_yd">
+  <compiler meshdir="." balanceinertia="true" />
+  <asset>
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_0.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_0" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_1.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_1" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_2.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_2" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_3.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_3" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_4.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_4" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_5.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_5" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_6.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_6" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_7.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_7" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_8.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_8" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_9.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_9" />
+    <mesh file="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_10.obj" scale="1 1 1" name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_10" />
+  </asset>
+  <worldbody>
+    <body name="Shurtape_Gaffers_Tape_Silver_2_x_60_yd" pos="0.009691 0.002877 0.050431" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0000 0.0000 0.0000" mass="0.2500" diaginertia="0.001571 0.001582 0.002772" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_4" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_5" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_6" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_7" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_8" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_9" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Shurtape_Gaffers_Tape_Silver_2_x_60_yd_collision_10" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

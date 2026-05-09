@@ -904,6 +904,7 @@ class NvdrRenderer:
 
             if self.use_label:
                 with nvtx.annotate("label()"):
+                    _ls_flat = self.ls.reshape(-1, 1).contiguous()
                     label, _ = dr.interpolate(
                         self.ls.reshape(-1, 1).contiguous(),
                         rast_out, self.fs)

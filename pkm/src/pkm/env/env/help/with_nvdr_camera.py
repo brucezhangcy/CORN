@@ -234,6 +234,10 @@ def get_link_mesh(urdf, link, use_col: bool = True,
         f = g.geometry.mesh.filename
         if 'package://' in f:
             f = f.replace('package://', '')
+        # Remap hardcoded /input paths to actual data root when running outside Docker
+        _data_root = os.environ.get('PKM_DATA_ROOT', '/input')
+        if f.startswith('/input/') and _data_root != '/input':
+            f = _data_root + f[len('/input'):]
 
         for root in [''] + alt_path:
             f2 = F'{root}/{f}'

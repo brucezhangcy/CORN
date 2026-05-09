@@ -143,14 +143,21 @@ def set_vulkan_device():
     Set vulkan device? Not sure what's happening.
     But without this, we cannot wrap to torch tensors.
     """
+    # If already set (e.g. pre-set by the caller), skip discovery.
+    if 'MESA_VK_DEVICE_SELECT' in os.environ:
+        print('vk_device (pre-set)', os.environ['MESA_VK_DEVICE_SELECT'])
+        return
     logging.warn('_configure_env() overrides'
                  + '`MESA_VK_DEVICE_SELECT` variable.')
     # Mysterious process of configuring vulkan.
     # Based on the following answer:
     # https://forums.developer.nvidia.com/t/create-camera-sensor-fail-on-buffer/186529/5
+    import shutil
+    vulkaninfo_bin = shutil.which('vulkaninfo') or 'vulkaninfo'
     vk_info = subprocess.run(
-        'vulkaninfo',
+        vulkaninfo_bin,
         env=dict(
+            PATH=os.environ.get('PATH', '/usr/bin:/bin'),
             MESA_VK_DEVICE_SELECT='list'),
         check=True,
         stderr=subprocess.PIPE,

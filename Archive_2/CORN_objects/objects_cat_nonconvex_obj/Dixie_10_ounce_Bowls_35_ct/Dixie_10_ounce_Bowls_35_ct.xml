@@ -1,0 +1,145 @@
+<mujoco model="Dixie_10_ounce_Bowls_35_ct">
+  <compiler meshdir="." balanceinertia="true" />
+  <asset>
+    <mesh file="Dixie_10_ounce_Bowls_35_ct.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_0.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_0" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_1.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_1" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_2.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_2" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_3.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_3" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_4.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_4" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_5.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_5" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_6.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_6" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_7.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_7" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_8.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_8" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_9.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_9" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_10.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_10" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_11.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_11" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_12.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_12" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_13.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_13" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_14.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_14" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_15.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_15" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_16.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_16" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_17.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_17" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_18.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_18" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_19.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_19" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_20.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_20" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_21.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_21" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_22.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_22" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_23.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_23" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_24.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_24" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_25.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_25" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_26.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_26" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_27.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_27" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_28.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_28" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_29.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_29" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_30.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_30" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_31.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_31" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_32.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_32" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_33.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_33" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_34.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_34" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_35.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_35" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_36.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_36" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_37.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_37" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_38.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_38" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_39.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_39" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_40.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_40" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_41.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_41" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_42.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_42" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_43.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_43" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_44.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_44" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_45.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_45" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_46.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_46" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_47.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_47" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_48.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_48" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_49.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_49" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_50.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_50" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_51.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_51" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_52.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_52" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_53.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_53" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_54.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_54" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_55.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_55" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_56.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_56" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_57.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_57" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_58.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_58" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_59.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_59" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_60.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_60" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_61.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_61" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_62.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_62" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_63.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_63" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_64.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_64" />
+    <mesh file="Dixie_10_ounce_Bowls_35_ct_collision_65.obj" scale="1 1 1" name="Dixie_10_ounce_Bowls_35_ct_collision_65" />
+  </asset>
+  <worldbody>
+    <body name="Dixie_10_ounce_Bowls_35_ct" pos="-0.111277 -0.055196 0.079906" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0000 0.0000 0.0000" mass="0.2500" diaginertia="0.001675 0.001683 0.002533" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_4" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_5" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_6" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_7" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_8" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_9" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_10" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_11" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_12" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_13" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_14" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_15" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_16" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_17" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_18" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_19" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_20" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_21" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_22" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_23" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_24" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_25" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_26" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_27" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_28" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_29" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_30" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_31" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_32" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_33" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_34" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_35" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_36" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_37" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_38" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_39" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_40" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_41" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_42" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_43" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_44" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_45" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_46" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_47" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_48" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_49" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_50" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_51" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_52" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_53" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_54" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_55" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_56" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_57" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_58" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_59" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_60" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_61" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_62" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_63" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_64" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Dixie_10_ounce_Bowls_35_ct_collision_65" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

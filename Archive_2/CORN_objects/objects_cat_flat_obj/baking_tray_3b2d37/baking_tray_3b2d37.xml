@@ -1,0 +1,43 @@
+<mujoco model="baking_tray_3b2d37">
+  <compiler meshdir="." />
+  <asset>
+    <mesh name="baking_tray_3b2d37_visual" file="baking_tray_3b2d37.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_0" file="baking_tray_3b2d37_collision_0.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_1" file="baking_tray_3b2d37_collision_1.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_2" file="baking_tray_3b2d37_collision_2.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_3" file="baking_tray_3b2d37_collision_3.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_4" file="baking_tray_3b2d37_collision_4.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_5" file="baking_tray_3b2d37_collision_5.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_6" file="baking_tray_3b2d37_collision_6.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_7" file="baking_tray_3b2d37_collision_7.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_8" file="baking_tray_3b2d37_collision_8.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_9" file="baking_tray_3b2d37_collision_9.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_10" file="baking_tray_3b2d37_collision_10.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_11" file="baking_tray_3b2d37_collision_11.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_12" file="baking_tray_3b2d37_collision_12.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_13" file="baking_tray_3b2d37_collision_13.obj" scale="1 1 1" />
+    <mesh name="baking_tray_3b2d37_collision_14" file="baking_tray_3b2d37_collision_14.obj" scale="1 1 1" />
+  </asset>
+  <worldbody>
+    <body name="baking_tray_3b2d37_body" pos="0.000980 -0.000007 0.007559" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0000 -0.0000 0.0000" mass="0.1000" diaginertia="0.000429 0.000805 0.001225" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_visual" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_4" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_5" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_6" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_7" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_8" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_9" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_10" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_11" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_12" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_13" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="baking_tray_3b2d37_collision_14" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

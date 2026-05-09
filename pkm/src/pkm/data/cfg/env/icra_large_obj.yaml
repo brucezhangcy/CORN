@@ -1,0 +1,13 @@
+# @package _global_
+# Extends icra_base with a wider object scale range [0.05, 0.20] m (radius).
+# Training distribution was [0.05, 0.10]; this adds the [0.10, 0.20] OOD regime
+# so the policy learns to handle larger objects that the gripper can't fully close around.
+defaults:
+  - icra_base
+
+env:
+  single_object_scene:
+    min_scale: 0.05
+    max_scale: 0.20
+
+env_name: 'icra_large_obj'

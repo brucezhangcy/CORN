@@ -11,7 +11,14 @@ import math
 import nvtx
 
 
-from flash_attn.flash_attention import FlashMHA
+try:
+    from flash_attn.flash_attention import FlashMHA
+except ImportError:
+    # flash_attn 2.x removed FlashMHA; provide a stub so imports succeed
+    # (FlashMHA is not used by the camera-exploration path)
+    class FlashMHA(nn.Module):
+        def __init__(self, *a, **kw):
+            raise RuntimeError("FlashMHA not available; install flash-attn==1.0.4")
 from transformers.activations import ACT2FN
 from pkm.models.sdf.encoder.point_tokens import SpatialSort, HilbertCode
 from pkm.models.common import (

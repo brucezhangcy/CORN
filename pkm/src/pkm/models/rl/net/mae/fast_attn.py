@@ -7,7 +7,12 @@ import torch as th
 import torch.nn as nn
 from einops import rearrange
 
-from flash_attn.flash_attention import FlashAttention
+try:
+    from flash_attn.flash_attention import FlashAttention
+except ImportError:
+    class FlashAttention(nn.Module):
+        def __init__(self, *a, **kw):
+            raise RuntimeError("FlashAttention not available")
 
 from transformers.models.vit_mae.modeling_vit_mae import (
     ViTMAEModel,

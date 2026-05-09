@@ -1,0 +1,141 @@
+<mujoco model="round_window_101290c6">
+  <compiler meshdir="." />
+  <asset>
+    <mesh name="round_window_101290c6_visual" file="round_window_101290c6.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_0" file="round_window_101290c6_collision_0.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_1" file="round_window_101290c6_collision_1.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_2" file="round_window_101290c6_collision_2.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_3" file="round_window_101290c6_collision_3.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_4" file="round_window_101290c6_collision_4.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_5" file="round_window_101290c6_collision_5.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_6" file="round_window_101290c6_collision_6.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_7" file="round_window_101290c6_collision_7.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_8" file="round_window_101290c6_collision_8.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_9" file="round_window_101290c6_collision_9.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_10" file="round_window_101290c6_collision_10.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_11" file="round_window_101290c6_collision_11.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_12" file="round_window_101290c6_collision_12.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_13" file="round_window_101290c6_collision_13.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_14" file="round_window_101290c6_collision_14.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_15" file="round_window_101290c6_collision_15.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_16" file="round_window_101290c6_collision_16.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_17" file="round_window_101290c6_collision_17.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_18" file="round_window_101290c6_collision_18.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_19" file="round_window_101290c6_collision_19.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_20" file="round_window_101290c6_collision_20.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_21" file="round_window_101290c6_collision_21.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_22" file="round_window_101290c6_collision_22.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_23" file="round_window_101290c6_collision_23.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_24" file="round_window_101290c6_collision_24.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_25" file="round_window_101290c6_collision_25.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_26" file="round_window_101290c6_collision_26.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_27" file="round_window_101290c6_collision_27.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_28" file="round_window_101290c6_collision_28.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_29" file="round_window_101290c6_collision_29.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_30" file="round_window_101290c6_collision_30.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_31" file="round_window_101290c6_collision_31.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_32" file="round_window_101290c6_collision_32.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_33" file="round_window_101290c6_collision_33.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_34" file="round_window_101290c6_collision_34.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_35" file="round_window_101290c6_collision_35.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_36" file="round_window_101290c6_collision_36.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_37" file="round_window_101290c6_collision_37.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_38" file="round_window_101290c6_collision_38.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_39" file="round_window_101290c6_collision_39.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_40" file="round_window_101290c6_collision_40.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_41" file="round_window_101290c6_collision_41.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_42" file="round_window_101290c6_collision_42.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_43" file="round_window_101290c6_collision_43.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_44" file="round_window_101290c6_collision_44.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_45" file="round_window_101290c6_collision_45.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_46" file="round_window_101290c6_collision_46.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_47" file="round_window_101290c6_collision_47.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_48" file="round_window_101290c6_collision_48.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_49" file="round_window_101290c6_collision_49.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_50" file="round_window_101290c6_collision_50.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_51" file="round_window_101290c6_collision_51.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_52" file="round_window_101290c6_collision_52.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_53" file="round_window_101290c6_collision_53.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_54" file="round_window_101290c6_collision_54.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_55" file="round_window_101290c6_collision_55.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_56" file="round_window_101290c6_collision_56.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_57" file="round_window_101290c6_collision_57.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_58" file="round_window_101290c6_collision_58.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_59" file="round_window_101290c6_collision_59.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_60" file="round_window_101290c6_collision_60.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_61" file="round_window_101290c6_collision_61.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_62" file="round_window_101290c6_collision_62.obj" scale="1 1 1" />
+    <mesh name="round_window_101290c6_collision_63" file="round_window_101290c6_collision_63.obj" scale="1 1 1" />
+  </asset>
+  <worldbody>
+    <body name="round_window_101290c6_body" pos="-0.000305 -0.000368 0.014179" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="-0.0010 -0.0000 -0.0004" mass="0.1000" diaginertia="0.000640 0.000641 0.001275" />
+      <geom type="mesh" mesh="round_window_101290c6_visual" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_4" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_5" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_6" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_7" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_8" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_9" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_10" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_11" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_12" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_13" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_14" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_15" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_16" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_17" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_18" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_19" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_20" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_21" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_22" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_23" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_24" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_25" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_26" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_27" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_28" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_29" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_30" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_31" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_32" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_33" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_34" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_35" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_36" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_37" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_38" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_39" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_40" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_41" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_42" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_43" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_44" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_45" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_46" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_47" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_48" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_49" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_50" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_51" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_52" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_53" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_54" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_55" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_56" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_57" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_58" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_59" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_60" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_61" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_62" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="round_window_101290c6_collision_63" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

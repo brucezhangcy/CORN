@@ -1,0 +1,16 @@
+# @package _global_
+
+defaults:
+  - icra_base
+
+env:
+  single_object_scene:
+    base_set: ['archive2']
+    filter_file: null
+    archive2:
+      root_path: '/home/brucezhang/Downloads/corn/Archive_2/CORN_objects'
+      obj_list: '/home/brucezhang/Downloads/corn/Archive_2/train_objects.txt'
+      cache_dir: '/tmp/archive2_poses'
+    num_object_types: 31
+
+env_name: 'archive2_train'

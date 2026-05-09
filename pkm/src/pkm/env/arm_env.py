@@ -40,6 +40,8 @@ FrankaDofPosVelNoGripper = spaces.Box(-2 * np.pi, +2 * np.pi, (14,))
 FrankaDofPosWithGripper = spaces.Box(-2 * np.pi, +2 * np.pi, (9,))
 # in case we implement mimic joints, should be (16,) -> (15,)
 FrankaDofPosVelWithGripper = spaces.Box(-2 * np.pi, +2 * np.pi, (16,))
+# Trossen WXAI: 6 arm joints + 2 gripper = 8 DOFs → 16D (pos+vel)
+TrossenDofPosVel = spaces.Box(-2 * np.pi, +2 * np.pi, (16,))
 Mass = spaces.Box(-np.inf, +np.inf, (1,))
 PhysParams = spaces.Box(-np.inf, +np.inf, (5,))
 
@@ -58,6 +60,7 @@ OBS_SPACE_MAP = {
     'pos7': FrankaDofPosNoGripper,
     'pos9': FrankaDofPosWithGripper,
     'pos_vel7': FrankaDofPosVelNoGripper,
+    'pos_vel8': TrossenDofPosVel,
     'pos_vel9': FrankaDofPosVelWithGripper,
     'wrench': Wrench,
     'mass': Mass,
@@ -139,6 +142,9 @@ def _get_obs_bound_map():
     vel7 = ([0] * 7, [1] * 7)
     vel9 = ([0] * 9, [1] * 9)
     pos_vel7 = _merge_bounds(pos7, vel7)
+    pos8 = ([0] * 8, [1] * 8)
+    vel8 = ([0] * 8, [1] * 8)
+    pos_vel8 = _merge_bounds(pos8, vel8)
     pos_vel9 = _merge_bounds(pos9, vel9)
     force = ([0] * 3, [30] * 3)
     torque = ([0] * 3, [1] * 3)
@@ -169,6 +175,7 @@ def _get_obs_bound_map():
         vel7=vel7,
         vel9=vel9,
         pos_vel7=pos_vel7,
+        pos_vel8=pos_vel8,
         pos_vel9=pos_vel9,
         force=force,
         torque=torque,

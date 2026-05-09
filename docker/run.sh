@@ -3,9 +3,9 @@
 set -exu
 
 # CONFIGURE DATA PATHS
-IG_PATH="/path/to/isaacgym"
-CACHE_PATH="/home/${USER}/.cache/pkm"
-DATA_PATH="/path/to/data/"
+IG_PATH="${IG_PATH:-/home/brucezhang/Downloads/isaacgym}"
+CACHE_PATH="${CACHE_PATH:-/home/${USER}/.cache/pkm}"
+DATA_PATH="${DATA_PATH:-/home/brucezhang/datasets}"
 
 # Figure out repository root.
 SCRIPT_DIR="$( cd "$( dirname $(realpath "${BASH_SOURCE[0]}") )" && pwd )"

@@ -9,7 +9,12 @@ import torch.nn as nn
 import einops
 
 from torch.nn.modules.activation import MultiheadAttention
-from flash_attn.flash_attention import FlashMHA
+try:
+    from flash_attn.flash_attention import FlashMHA
+except ImportError:
+    class FlashMHA(nn.Module):
+        def __init__(self, *a, **kw):
+            raise RuntimeError("FlashMHA not available")
 
 from pkm.models.common import PosEncodingSine, MLP
 from pkm.models.common import replace_layer

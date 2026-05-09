@@ -1,0 +1,59 @@
+<mujoco model="3D_Dollhouse_Sofa">
+  <compiler meshdir="." balanceinertia="true" />
+  <asset>
+    <mesh file="3D_Dollhouse_Sofa.obj" scale="1 1 1" name="3D_Dollhouse_Sofa" />
+    <mesh file="3D_Dollhouse_Sofa_collision_0.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_0" />
+    <mesh file="3D_Dollhouse_Sofa_collision_1.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_1" />
+    <mesh file="3D_Dollhouse_Sofa_collision_2.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_2" />
+    <mesh file="3D_Dollhouse_Sofa_collision_3.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_3" />
+    <mesh file="3D_Dollhouse_Sofa_collision_4.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_4" />
+    <mesh file="3D_Dollhouse_Sofa_collision_5.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_5" />
+    <mesh file="3D_Dollhouse_Sofa_collision_6.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_6" />
+    <mesh file="3D_Dollhouse_Sofa_collision_7.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_7" />
+    <mesh file="3D_Dollhouse_Sofa_collision_8.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_8" />
+    <mesh file="3D_Dollhouse_Sofa_collision_9.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_9" />
+    <mesh file="3D_Dollhouse_Sofa_collision_10.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_10" />
+    <mesh file="3D_Dollhouse_Sofa_collision_11.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_11" />
+    <mesh file="3D_Dollhouse_Sofa_collision_12.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_12" />
+    <mesh file="3D_Dollhouse_Sofa_collision_13.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_13" />
+    <mesh file="3D_Dollhouse_Sofa_collision_14.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_14" />
+    <mesh file="3D_Dollhouse_Sofa_collision_15.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_15" />
+    <mesh file="3D_Dollhouse_Sofa_collision_16.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_16" />
+    <mesh file="3D_Dollhouse_Sofa_collision_17.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_17" />
+    <mesh file="3D_Dollhouse_Sofa_collision_18.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_18" />
+    <mesh file="3D_Dollhouse_Sofa_collision_19.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_19" />
+    <mesh file="3D_Dollhouse_Sofa_collision_20.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_20" />
+    <mesh file="3D_Dollhouse_Sofa_collision_21.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_21" />
+    <mesh file="3D_Dollhouse_Sofa_collision_22.obj" scale="1 1 1" name="3D_Dollhouse_Sofa_collision_22" />
+  </asset>
+  <worldbody>
+    <body name="3D_Dollhouse_Sofa" pos="-0.017293 -0.030069 0.063393" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0000 0.0000 0.0000" mass="0.2500" diaginertia="0.000625 0.002072 0.002041" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_4" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_5" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_6" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_7" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_8" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_9" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_10" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_11" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_12" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_13" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_14" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_15" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_16" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_17" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_18" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_19" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_20" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_21" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="3D_Dollhouse_Sofa_collision_22" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

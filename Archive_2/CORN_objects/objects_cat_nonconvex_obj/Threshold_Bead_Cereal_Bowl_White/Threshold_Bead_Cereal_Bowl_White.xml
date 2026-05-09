@@ -1,0 +1,109 @@
+<mujoco model="Threshold_Bead_Cereal_Bowl_White">
+  <compiler meshdir="." balanceinertia="true" />
+  <asset>
+    <mesh file="Threshold_Bead_Cereal_Bowl_White.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_0.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_0" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_1.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_1" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_2.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_2" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_3.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_3" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_4.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_4" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_5.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_5" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_6.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_6" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_7.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_7" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_8.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_8" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_9.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_9" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_10.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_10" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_11.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_11" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_12.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_12" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_13.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_13" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_14.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_14" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_15.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_15" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_16.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_16" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_17.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_17" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_18.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_18" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_19.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_19" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_20.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_20" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_21.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_21" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_22.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_22" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_23.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_23" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_24.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_24" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_25.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_25" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_26.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_26" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_27.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_27" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_28.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_28" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_29.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_29" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_30.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_30" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_31.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_31" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_32.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_32" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_33.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_33" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_34.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_34" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_35.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_35" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_36.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_36" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_37.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_37" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_38.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_38" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_39.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_39" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_40.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_40" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_41.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_41" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_42.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_42" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_43.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_43" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_44.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_44" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_45.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_45" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_46.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_46" />
+    <mesh file="Threshold_Bead_Cereal_Bowl_White_collision_47.obj" scale="1 1 1" name="Threshold_Bead_Cereal_Bowl_White_collision_47" />
+  </asset>
+  <worldbody>
+    <body name="Threshold_Bead_Cereal_Bowl_White" pos="0.000983 0.000124 0.064075" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0000 0.0000 0.0000" mass="0.2500" diaginertia="0.001416 0.001445 0.002368" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_1" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_2" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_3" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_4" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_5" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_6" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_7" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_8" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_9" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_10" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_11" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_12" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_13" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_14" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_15" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_16" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_17" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_18" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_19" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_20" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_21" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_22" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_23" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_24" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_25" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_26" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_27" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_28" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_29" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_30" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_31" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_32" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_33" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_34" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_35" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_36" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_37" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_38" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_39" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_40" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_41" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_42" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_43" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_44" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_45" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_46" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+      <geom type="mesh" mesh="Threshold_Bead_Cereal_Bowl_White_collision_47" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

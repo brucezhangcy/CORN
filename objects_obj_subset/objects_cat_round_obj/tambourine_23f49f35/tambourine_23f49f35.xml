@@ -1,0 +1,48 @@
+<mujoco model="tambourine_23f49f35">
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" contype="0" conaffinity="0" />
+    </default>
+    <default class="collision">
+      <geom group="3" type="mesh" />
+    </default>
+  </default>
+  <asset>
+    <mesh file="tambourine_23f49f35.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_0.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_1.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_2.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_3.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_4.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_5.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_6.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_7.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_8.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_9.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_10.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_11.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_12.obj" scale="1 1 1" />
+    <mesh file="tambourine_23f49f35_collision_13.obj" scale="1 1 1" />
+  </asset>
+  <worldbody>
+    <body name="tambourine_23f49f35" pos="0.000092 0.000180 0.023202" quat="1 0 0 0">
+      <joint type="free" />
+      <geom mesh="tambourine_23f49f35" class="visual" />
+      <geom mesh="tambourine_23f49f35_collision_0" rgba="0.6676804522486842 0.8995294313352027 0.43574836122469884 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_1" rgba="0.8867441604889826 0.038082518292528955 0.21777743766869972 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_2" rgba="0.6544792402936552 0.16285691378274603 0.6585002155664474 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_3" rgba="0.449525692629666 0.9597232105998365 0.10857676861770815 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_4" rgba="0.44791691136057177 0.33916826829551716 0.4012795977665068 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_5" rgba="0.1145946870968938 0.08103182128241182 0.04285855488780055 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_6" rgba="0.646537291064128 0.5465556571559428 0.4354424682561695 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_7" rgba="0.9242052242852141 0.29039930230413347 0.5249695043979452 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_8" rgba="0.1762423272883089 0.42286586774971435 0.6429756491778874 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_9" rgba="0.38320838843758465 0.10012093222237983 0.5623859909432865 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_10" rgba="0.5385547122734381 0.4489879412294949 0.3928436932036531 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_11" rgba="0.9059728601107473 0.6785956539341 0.34087006109780693 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_12" rgba="0.5154967546852223 0.4515196868393144 0.5561564705273345 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <geom mesh="tambourine_23f49f35_collision_13" rgba="0.8370907869606675 0.48083948722086256 0.10187041605546165 1" class="collision" density="97.0678" friction="0.734 0.005 0.0001" />
+      <inertial pos="0.0000 0.0000 0.0000" mass="0.1000" diaginertia="0.001204 0.002351 0.001223" />
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,15 @@
+<mujoco model="Office_Depot_Dell_Series_9_Ink_Cartridge_Black_MK992">
+  <compiler meshdir="." balanceinertia="true" />
+  <asset>
+    <mesh file="Office_Depot_Dell_Series_9_Ink_Cartridge_Black_MK992.obj" scale="1 1 1" name="Office_Depot_Dell_Series_9_Ink_Cartridge_Black_MK992" />
+    <mesh file="Office_Depot_Dell_Series_9_Ink_Cartridge_Black_MK992_collision_0.obj" scale="1 1 1" name="Office_Depot_Dell_Series_9_Ink_Cartridge_Black_MK992_collision_0" />
+  </asset>
+  <worldbody>
+    <body name="Office_Depot_Dell_Series_9_Ink_Cartridge_Black_MK992" pos="-0.002021 0.001210 0.064182" quat="1 0 0 0">
+      <joint type="free" />
+      <inertial pos="0.0000 0.0000 0.0000" mass="0.1000" diaginertia="0.000846 0.0010984 0.0005008" />
+      <geom type="mesh" mesh="Office_Depot_Dell_Series_9_Ink_Cartridge_Black_MK992" contype="1" conaffinity="1" group="1" density="0" rgba="0.8 0.8 0.8 1" />
+      <geom type="mesh" mesh="Office_Depot_Dell_Series_9_Ink_Cartridge_Black_MK992_collision_0" condim="4" friction="0.4 0.005 0.0001" solref="0.02 1" solimp="0.85 0.9 0.001" margin="0.001" rgba="0 0 1 0.2" group="3" />
+    </body>
+  </worldbody>
+</mujoco>

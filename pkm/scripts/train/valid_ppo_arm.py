@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 
+import numpy as np
+if not hasattr(np, 'float'):
+    np.float = float  # deprecated alias removed in NumPy 1.24
+
 from isaacgym import gymtorch
 from isaacgym import gymapi
 from isaacgym import gymutil
@@ -84,9 +88,9 @@ def main(cfg: Config):
     seed = set_seed(cfg.env.seed)
     if (cfg.use_nvdr_record_episode or cfg.use_nvdr_record_viewer):
         cfg.env.track_debug_lines = True
-    env = load_env(cfg, None, None,
-                   freeze_env=False,
-                   check_viewer=False)
+    cfg, env = load_env(cfg, None,
+                        freeze_env=False,
+                        check_viewer=False)
 
     if cfg.use_nvdr_record_episode:
         env = NvdrRecordEpisode(cfg.nvdr_record_episode, env,
